@@ -1,18 +1,12 @@
-# **Migrate to github**
-The Prost repository has moved to [github](https://github.com/prost-planner/prost) and can now be found at 
-
-[https://github.com/prost-planner/prost](https://github.com/prost-planner/prost).
-
-Information on how to transform your mercurial repository into a git repository that is compatible with your own local copy can be found in the Prost documenation at github.
-
-
 # **Welcome**
 
-Welcome to the website of the probabilistic planning system PROST, which participated at the (fully observable) MDP track of [IPPC 2011](http://users.cecs.anu.edu.au/~ssanner/IPPC_2011/) and [IPPC 2014](https://cs.uwaterloo.ca/~mgrzes/IPPC_2014/). An overview on the algorithms used in the IPPC 2011 configuration is described in the [ICAPS 2012 paper](http://ai.cs.unibas.ch/papers/keller-eyerich-icaps2012.pdf): PROST is based on the UCT algorithm, which is initialized with a iterative deepening search on a most-likely determinized simplification of the original task. The used input language is RDDL, a brief documentation of which can be found [here](http://users.cecs.anu.edu.au/ssanner/IPPC_2011/RDDL.pdf). If you want to cite the PROST planner, this is the correct paper to do so, even though the latest version contains only few lines of code that ran already in 2011. 
+Welcome to the website of the probabilistic planning system PROST, which participated at the (fully observable) MDP track of [IPC 2011](http://users.cecs.anu.edu.au/~ssanner/IPPC_2011/) and [IPC 2014](https://cs.uwaterloo.ca/~mgrzes/IPPC_2014/) and is the base of the Prost-DD planner that participated at [IPC 2018](https://ipc2018-probabilistic.bitbucket.io/).
 
-In 2013, the PROST planner has been extended and is now a framework that supports several planner configurations that are described in the [ICAPS 2013 paper](http://ai.cs.unibas.ch/papers/keller-helmert-icaps2013.pdf) on the Trial-based Heuristic Tree Search (THTS) framework, a generalization of the well-known Monte-Carlo Tree Search framework. If you mention the algorithms that are implemented in PROST, this is most likely the correct paper to cite. An overview on the implemented algorithms is given in [Thomas' PhD thesis](http://ai.cs.unibas.ch/papers/keller-dissertation.pdf), where several anytime optimal THTS algorithms have been implemented in PROST and compared.
+An overview on the algorithms used in the IPPC 2011 configuration is described in the [ICAPS 2012 paper](http://ai.cs.unibas.ch/papers/keller-eyerich-icaps2012.pdf): PROST is based on the UCT algorithm, which is initialized with a iterative deepening search on a most-likely determinized simplification of the original task. The used input language is RDDL, a brief documentation of which can be found [here](http://users.cecs.anu.edu.au/ssanner/IPPC_2011/RDDL.pdf). If you want to cite the PROST planner, this is the correct paper to do so, even though the latest version contains only few lines of code that ran already in 2011. 
 
-In case you have any questions about the usage of PROST, feel free to write us an [email](mailto:tho.keller@unibas.ch,geisserf@informatik.uni-freiburg.de). If you encounter a bug, please check the [issue-tracker](https://bitbucket.org/tkeller/prost/issues?status=new&status=open) and add your issue if it is not already there or leave a comment in the existing issue to let us know that the feature or bug is important to your work.
+In 2013, the PROST planner has been extended and is now a framework that supports several planner configurations that are described in the [ICAPS 2013 paper](http://ai.cs.unibas.ch/papers/keller-helmert-icaps2013.pdf) on the Trial-based Heuristic Tree Search (THTS) framework, a generalization of the well-known Monte-Carlo Tree Search framework. If you mention the algorithms that are implemented in PROST, this or [Thomas' PhD thesis](http://ai.cs.unibas.ch/papers/keller-dissertation.pdf) is most likely the correct paper to cite.
+
+In case you have any questions about the usage of PROST, feel free to write us an [email](mailto:tho.keller@unibas.ch,florian.geisser@anu.edu.au). If you encounter a bug, please check the [issue-tracker](https://bitbucket.org/tkeller/prost/issues?status=new&status=open) and add your issue if it is not already there or leave a comment in the existing issue to let us know that the feature or bug is important to your work.
 
 ***
 
