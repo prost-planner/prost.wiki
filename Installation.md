@@ -1,0 +1,107 @@
+# **Installation**
+
+In the following, we describe how to install PROST on a Ubuntu system. Over the last few years, we had several Ubuntu versions installed and never encountered any problems with the installation routine, so we assume that it should work on any sufficiently recent version. At the moment, no other operating system is supported, but we are working on the integration of a patch that allows to run PROST on Windows (see issue #31 for more information). 
+
+PROST is distributed in the hope that it will be useful to anyone, but without any warranty. Even though the source files in the repository do not contain licensing information at the moment, the planner is published under the GNU General Public License 3 (GPL).
+
+We will install PROST in the directory prost-planner of our home directory and we assume that this is the working directory for the remainder of the installation. For this, open a terminal and type:
+
+```
+cd ~ && mkdir prost-planner && cd prost-planner
+```
+
+
+***
+
+### **Dependencies**
+* Mercurial
+* g++
+* cmake
+* [BuDDy](http://sourceforge.net/projects/buddy/)
+* Flex / Bison
+* Java (for the rddl server)
+
+All dependencies are installed by the following command:
+
+```
+$ sudo apt install mercurial g++ cmake bison flex libbdd-dev default-jre
+```
+
+***
+
+### **Obtaining PROST**
+The source code is made available in a public mercurial repository. You can clone it into your working directory with the following command:
+
+```
+$ hg clone http://hg@bitbucket.org/tkeller/prost
+$ cd prost
+```
+
+***
+
+### **Compilation**
+
+The planner consists of two parts, a parsing component which can be found in `~/prost-planner/prost/src/rddl_parser`, and the search component in `~/prost-planner/prost/src/search`. Since September 2018, when issue #38 has been merged, both components are compiled in RELEASE mode in a single step by running the build script that can be found in the root folder of the planner with
+
+```
+$ ./build.py
+```
+
+and in DEBUG mode by running
+
+```
+$ ./build.py --debug
+```
+
+If you plan to perform experiments with PROST, please use the RELEASE mode.
+
+***
+
+### **Running PROST**
+
+PROST is an online planner that interleaves planning and execution, so it requires interaction with a simulation environment. We use the server from the rddlsim project, which can be installed by cloning the public git repository with
+```
+$ cd ~/prost-planner/
+$ git clone https://github.com/ssanner/rddlsim
+$ cd rddlsim
+```
+and running the compile script:
+
+```
+$ ./compile
+```
+
+The simplest way to use rddlsim in combination with PROST is to set an environment variable RDDLSIM_ROOT that points to `~/prost-planner/rddlsim`, e.g. by adding `export RDDLSIM_ROOT=/home/<username>/prost-planner/rddlsim` to the file `~/.bashrc`. Note that you have to replace <username> with your Ubuntu username:
+
+```
+$ echo "export RDDLSIM_ROOT=/home/<username>/prost-planner/rddlsim" >> /home/<username>/.bashrc
+```
+
+This enables the usage of the run-server script from the testbed folder. For instance, to start the server on the elevators domain of IPC 2011 (all other RDDL domains that were used in an IPC can also be found in the `testbed/benchmarks` folder), execute
+
+```
+$ cd ~/prost-planner/prost/testbed
+$ ./run-server benchmarks/elevators-2011/
+
+```
+Note that the server has to keep running in order to be able to run the planner (e.g. once you started rddl server via ./run-server open another terminal to run PROST).
+
+PROST consists of two components: a parser (in `src/rddl_parser`) and a search component (in `src/search`). Both are called sequentially with the prost.py script that can be found in the top level directory of the PROST repository
+
+```
+$ cd ~/prost-planner/prost
+$ ./prost.py [BUILD_MODE] INSTANCE_NAME CONFIG
+
+```
+where INSTANCE_NAME is the name of an instance loaded with rddlsim (e.g., elevators_inst_mdp__1 for the first instance of the elevators domain of IPC 2011). If you use PROST this way, the parser will create an output file that is passed to the search component. At the end of the run, that output file is deleted. 
+
+CONFIG is the configuration you want to use for the search component. To run the PROST planner in the version that was used at IPPC 2011 (2014) and a seed of 1, replace CONFIG with `"[PROST -s 1 -se [IPPC2011]]"` (`"[PROST -s 1 -se [IPPC2014]]"`). For more information on search parameters of PROST and to see all search algorithms and heuristics that are implemented, run prost.py without any arguments.
+
+To summarize, the following command runs the PROST version that was used at IPPC 2014 on the first instance of the elevators domain seeded with 1:
+
+```
+$ ./prost.py elevators_inst_mdp__1 "[PROST -s 1 -se [IPPC2014]]"
+
+```
+
+Note that there is also a README file in the repository. In case neither this description nor the README file are sufficient for your needs, please do not hesitate to contact us via email.
