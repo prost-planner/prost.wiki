@@ -6,7 +6,7 @@ An overview on the algorithms used in the IPPC 2011 configuration is described i
 
 In 2013, the PROST planner has been extended and is now a framework that supports several planner configurations that are described in the [ICAPS 2013 paper](http://ai.cs.unibas.ch/papers/keller-helmert-icaps2013.pdf) on the Trial-based Heuristic Tree Search (THTS) framework, a generalization of the well-known Monte-Carlo Tree Search framework. If you mention the algorithms that are implemented in PROST, this or [Thomas' PhD thesis](http://ai.cs.unibas.ch/papers/keller-dissertation.pdf) is most likely the correct paper to cite.
 
-In case you have any questions about the usage of PROST, feel free to write us an [email](mailto:tho.keller@unibas.ch,florian.geisser@anu.edu.au). If you encounter a bug, please check the [issue-tracker](https://bitbucket.org/tkeller/prost/issues?status=new&status=open) and add your issue if it is not already there or leave a comment in the existing issue to let us know that the feature or bug is important to your work.
+In case you have any questions about the usage of PROST, feel free to write us an [email](mailto:tho.keller@unibas.ch,florian.geisser@anu.edu.au). If you encounter a bug, please check the [issue-tracker](https://github.com/prost-planner/prost/issues) and add your issue if it is not already there or leave a comment in the existing issue to let us know that the feature or bug is important to your work.
 
 ***
 
@@ -18,10 +18,11 @@ In case you have any questions about the usage of PROST, feel free to write us a
 ***
 
 # **News**
+* The Prost repo is now a git repo and has moved to github. (18 October 2019)
 * Prost is now built with CMake ((Issue #38). (14 September 2018)
 * Congratulations to Florian Geißer and David Speck who won the discrete MDP probabilistic track of IPC 2018 with their (Prost based) Prost-DD planner. (29 June 2018)
 * We have added a new component to the planner that reduces its dependency from rddlsim: from now on, it is possible to directly parse rddl files (without having to translate them to rddl_prefix first). Even though both parsers can be used at the moment, the rddl_prefix parser will not be maintained any longer (and will be removed eventually). (17 October 2016)
-* We moved the website and repository to be hosted at bitbucket, which provides us with an an affiliation-independent platform and also some new features like this Wiki or a proper [issue-tracker](https://bitbucket.org/tkeller/prost/issues). (26 August 2016)
+* We moved the website and repository to be hosted at bitbucket, which provides us with an an affiliation-independent platform and also some new features like this Wiki or a proper issue-tracker. (26 August 2016)
 * Over the past few months, we have altered the planner structure significantly. It closely resembles the THTS ingredient structure with own classes for each ingredient. Most importantly, this allows to specify a large number of THTS algorithms by simply mixing and matching the corresponding ingredients. (21 December 2015)
 * Winner of IPPC2014! The [IPPC 2014](https://www.cs.kent.ac.uk/people/staff/mg483/IPPC_2014/index.html) results are published and we have successfully defended our title! (27 June 2014)
 * The planner has been extended to work with finite-domain variables instead of boolean ones, which allows the usage of enums (Issue #4). (20 February 2014)
