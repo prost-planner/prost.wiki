@@ -38,13 +38,15 @@ In case you have any questions about the usage of PROST, feel free to write us a
 
 There are quite a few people who have contributed to PROST since the planner's development was started around December 2010, and this is the place where we give credit to whom credit is due (these are ordered alphabetically):
 
+* Augusto Blaas Correa (core developer, 2019)
 * Patrick Eyerich (core developer, 2010-2012)
-* Florian Geißer (core developer, 2014-2018)
+* Florian Geißer (core developer, 2014-2019)
 * Max Grüner (bug fix, 2015)
-* Thomas Keller (core developer, 2010-2018)
+* Thomas Keller (core developer, 2010-2019)
 * Dorde Relic (HiWi, 2016-2018)
 * Scott Sanner (TCP/IP client, 2010)
 * Joris Scharpff (readme and installation description, 2013)
+* David Speck (core developer, 2019)
 * Florent Teichteil-Koenigsbuch (Windows support, 2016)
 
 Finally, if you 
