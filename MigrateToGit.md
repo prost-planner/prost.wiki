@@ -2,7 +2,7 @@
 
 For quite a while, the Prost repository was hosted as a mercurial repository at bitbucket. After bitbucket's decision to end mercurial support, we decided to convert the repository to git and migrate it to github. We took this chance to tidy up the repository and get rid of parts of the history that do no longer play a role (thereby shrinking the repository to approximately half its size).
 
-If you have never used Prost or you have used Prost but never developed anything in the code base yourself, this doesn't affect you at all. Simply follow the instruction on [how to download and install PROST](Installation).
+If you have never used Prost or you have used Prost but never developed anything in the code base yourself, this doesn't affect you at all. Simply follow the instructions on [how to download and install PROST](Installation).
 
 If you have a local fork that derived from the Prost mercurial repository and you would like to make that fork compatible with the new git repository (e.g., to update your work with the latest changes in the master branch), please follow the following instruction:
 
