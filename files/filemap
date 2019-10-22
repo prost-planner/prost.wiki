@@ -1,0 +1,15 @@
+include "."
+exclude ".hgignore"
+exclude "src/test"
+exclude "testbed/highscores"
+exclude "scripts/analyze_incomplete_results.py"
+exclude "scripts/analyze_results.py"
+exclude "scripts/analyze_results_no_min.py"
+exclude "scripts/summarize_incomplete_results.py"
+exclude "scripts/summarize_results.py"
+exclude "scripts/gcovr"
+exclude "scripts/latex.py"
+exclude "scripts/statistics.py"
+exclude "scripts/upload.py"
+
+
