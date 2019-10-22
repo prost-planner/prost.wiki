@@ -1,4 +1,4 @@
-## How to migrate your mercurial PROST repository to git
+# How to migrate your mercurial PROST repository to git
 
 For quite a while, the Prost repository was hosted as a mercurial repository at bitbucket. After bitbucket's decision to end mercurial support, we decided to convert the repository to git and migrate it to github. We took this chance to tidy up the repository and get rid of parts of the history that do no longer play a role (thereby shrinking the repository to approximately half its size).
 
