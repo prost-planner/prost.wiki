@@ -10,7 +10,8 @@ If you have a local fork that derived from the Prost mercurial repository and yo
 
     `hg convert --authormap authormap --filemap filemap /path/to/fork /path/to/tidy/fork`
 
-DOWNLOAD WHERE?
+  where authormap and filemap are files that can be obtained here.
+
 2. Now you need to convert the cleaned up mercurial fork to git. We used the built in "import" mechanism of github to do the conversion by first pushing the fork to a new repository at github 
 
     `hg push ssh://hg@bitbucket.org/tkeller/prost-tidy`
