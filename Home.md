@@ -12,6 +12,7 @@ In case you have any questions about the usage of PROST, feel free to write us a
 
 # **Wiki hotlinks**
 * [How to download and install PROST](Installation)
+* [How to migrate your mercurial PROST repository to git](MigrateToGit)
 * [How to evaluate PROST](Evaluation)
 * [PROST configurations](Configurations)
 * [For developers](ForDevelopers)
