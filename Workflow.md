@@ -23,7 +23,7 @@ If you are about to develop some enhancement or fix some bug, you should stick t
     * Initializers: Expand, Single
     * Heuristic for Initializers: IDS, Uniform, MLS, RandomWalk
     * Recommendation Functions: EBA, MPA
-    * Also make sure to use the IPPC2011 and IPPC2014 configurations. If the planner becomes significantly worse, find out why this is the case and fix it.
+    * Also make sure to use the IPC2011 and IPC2014 configurations. If the planner becomes significantly worse, find out why this is the case and fix it.
 12. Find a reviewer for the final review and submit a pull request. 
 13. Discuss the implementation with that reviewer and make final adaptions based on the discussion. If anything important comes up during discussion, make sure to add a note in the issue tracker as the pull request discussion will not be archived.
 14. When the developer and the reviewer agree that the issue is resolved, the reviewer closes the pull request by merging the code into the default branch of the prost-dev repository. Please make sure that the issue branch is closed (this is a github option).
