@@ -13,7 +13,7 @@ What we want is an action recommendation function that recommends the *first*
 child if there is an even number of children, and the *last* child otherwise.
 
 Let us first see what methods an action recommendation function has to support.
-The base implementation in [`src/search/recommendation_function.h`](../default/src/search/recommendation_function.h) provides multiple optional
+The base implementation in [`src/search/recommendation_function.h`](../../tree/master/src/search/recommendation_function.h) provides multiple optional
 methods, such as an initial learning phase which is called before search starts
 (`learn`), and requires one mandatory method: `recommend`, which takes as input
 a search node and a vector in which the result is stored.
@@ -61,7 +61,7 @@ void BipolarRecommendation::recommend(SearchNode const* /*rootNode*/,
                                       std::vector<int>& /*bestActions*/) {}
 ```
 
-We add the source to [`src/search/CMakeLists.txt`](../default/src/search/CMakeLists.txt) (add bipolar_recommendation to the sources
+We add the source to [`src/search/CMakeLists.txt`](../../tree/master/src/search/CMakeLists.txt) (add bipolar_recommendation to the sources
 following `set(SEARCH-SOURCES` , note that the list is alphabetical)
 and compile the planner to see if our declaration is well-defined.
 
@@ -91,7 +91,7 @@ TEST_CASE("Testing BipolarRecommendation") {
 }
 ```
 
-and add the corresponding entry into [`src/search/CMakeLists.txt`](../default/src/search/CMakeLists.txt):
+and add the corresponding entry into [`src/search/CMakeLists.txt`](../../tree/master/src/search/CMakeLists.txt):
 
 ```
 set(SEARCH_TESTS
