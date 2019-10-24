@@ -10,9 +10,9 @@ If you are about to develop some enhancement or fix some bug, you should stick t
 2. Switch to the default branch of the prost development repository (``$ git checkout master``) and update to the latest version (``$ git pull``).
 3. Create a new branch. If the issue you are working on is **issue #x** in the issue tracker, name the branch **issue-x**. Please make sure that the name is (really!) the word "issue, followed by a minus sign, followed by the number. Assuming you work on issue 42, the following command creates the correct (local) branch: ``` $ git checkout -b issue-42 ```.
 4. Make sure the first commit you do on this branch starts with the sentence ``"Started issue-42 branch."``` and then follow with the rest of your commit messages.
-5. We recommend to follow a test-driven development workflow. A tutorial on how to add unit tests in the planner can be found [here](Unit-tests).
+5. We recommend to follow a test-driven development workflow. A tutorial on how to add unit tests in the planner can be found [here](../UnitTests).
 6. Resolve the issue in the branch. If there are open questions, discuss in the [issue-tracker](https://github.com/prost-planner/prost/issues) of the prost repository.
-7. Always make sure that your changes are compatible with the [coding style](Coding-conventions).
+7. Always make sure that your changes are compatible with the [coding style](../CodingConventions).
 8. If you would like to share your code (because the issue is resolved or for some intermediate discussion), push your changes to the prost-dev repository with `` $ git push --set-upstream origin issue-42``. The parameters after "git push" are only necessary the first time you push a branch to the prost-dev repository.
 9. If you would like to have someone look at your code _even though the issue isn't fixed yet_, find a reviewer who agrees to review your code and use a pull request to discuss the current state of the work. The pull request is declined at the end of the discussion.
 10. Once you implemented everything make sure that your branch is up to date with the default branch. This can be achieved with `git rebase master`. Manage all conflicts that arise.
