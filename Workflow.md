@@ -15,7 +15,8 @@ If you are about to develop some enhancement or fix some bug, you should stick t
 7. Always make sure that your changes are compatible with the [coding style](Coding-conventions).
 8. If you would like to share your code (because the issue is resolved or for some intermediate discussion), push your changes to the prost-dev repository with `` $ git push --set-upstream origin issue-42``. The parameters after "git push" are only necessary the first time you push a branch to the prost-dev repository.
 9. If you would like to have someone look at your code _even though the issue isn't fixed yet_, find a reviewer who agrees to review your code and use a pull request to discuss the current state of the work. The pull request is declined at the end of the discussion.
-10. Before the final review, run experiments. Make sure to use meaningful configurations. If in doubt, it makes sense to have configurations such that all of the following THTS ingredients are included at least once:
+10. Once you implemented everything make sure that your branch is up to date with the default branch. This can be achieved with `git rebase master`. Manage all conflicts that arise.
+11. Before the final review, run experiments. Make sure to use meaningful configurations. If in doubt, it makes sense to have configurations such that all of the following THTS ingredients are included at least once:
     * Action Selection: UCB1
     * Outcome Selection: MC, UMC
     * Backup Function: MC, MaxMC, PB
@@ -23,8 +24,8 @@ If you are about to develop some enhancement or fix some bug, you should stick t
     * Heuristic for Initializers: IDS, Uniform, MLS, RandomWalk
     * Recommendation Functions: EBA, MPA
     * Also make sure to use the IPPC2011 and IPPC2014 configurations. If the planner becomes significantly worse, find out why this is the case and fix it.
-11. Find a reviewer for the final review and submit a pull request. 
-12. Discuss the implementation with that reviewer and make final adaptions based on the discussion. If anything important comes up during discussion, make sure to add a note in the issue tracker as the pull request discussion will not be archived.
-13. When the developer and the reviewer agree that the issue is resolved, the reviewer closes the pull request by merging the code into the default branch of the prost-dev repository. Please make sure that the issue branch is closed (this is a github option).
-14. The reviewer pushes the updated default branch to the prost repository via ``git push --branch default --new-branch https://github.com/prost-planner/prost``
-15. The reviewer closes the issue in the issue tracker and adds a link to the hash of the merge commit.
+12. Find a reviewer for the final review and submit a pull request. 
+13. Discuss the implementation with that reviewer and make final adaptions based on the discussion. If anything important comes up during discussion, make sure to add a note in the issue tracker as the pull request discussion will not be archived.
+14. When the developer and the reviewer agree that the issue is resolved, the reviewer closes the pull request by merging the code into the default branch of the prost-dev repository. Please make sure that the issue branch is closed (this is a github option).
+15. The reviewer pushes the updated default branch to the prost repository via ``git push --branch default --new-branch https://github.com/prost-planner/prost``
+16. The reviewer closes the issue in the issue tracker and adds a link to the hash of the merge commit.
