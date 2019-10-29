@@ -29,7 +29,7 @@ $ sudo apt install git g++ cmake bison flex libbdd-dev
 ***
 
 ### **Obtaining PROST**
-The source code is made available in a public mercurial repository. You can clone it to the directory prost-planner in your home folder with the following command:
+The source code is made available in a public git repository. You can clone it to the directory prost-planner in your home folder with the following command:
 
 ```
 $ git clone git@github.com:prost-planner/prost.git ~/prost-planner
