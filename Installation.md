@@ -7,7 +7,7 @@ PROST is distributed in the hope that it will be useful to anyone, but without a
 We will install PROST in the directory prost-planner of our home directory and we assume that this is the working directory for the remainder of the installation. Of course, you can replace ~/prost-planner with any other directory, but we assume for the rest of this installation guide that this is the folder where PROST is installed. As a first step, open a terminal and type:
 
 ```
-cd ~ && mkdir prost-planner && cd prost-planner
+cd ~ && mkdir prost-planner
 ```
 
 
