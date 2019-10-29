@@ -39,7 +39,7 @@ If you are about to develop some enhancement or fix some bug, you should stick t
 
 13. Discuss the implementation with that reviewer and make final adaptions based on the discussion. If anything important comes up during discussion, make sure to add a note in the issue tracker as the pull request discussion will not be archived.
 
-14. When the developer and the reviewer agree that the issue is resolved, the reviewer closes the pull request by merging the code into the master branch of the prost-dev repository. Please make sure that the issue branch is closed (this is a github option).
+14. When the developer and the reviewer agree that the issue is resolved, the reviewer closes the pull request by merging the code into the master branch of the prost-dev repository. Delete the branch after performing the merge (github asks this after having merged).
 
 15. The reviewer pushes the updated default branch to the prost repository via ``git push --branch master --new-branch https://github.com/prost-planner/prost``
 
