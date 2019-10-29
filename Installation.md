@@ -4,7 +4,7 @@ In the following, we describe how to install PROST on a Ubuntu system. Over the 
 
 PROST is distributed in the hope that it will be useful to anyone, but without any warranty. Even though the source files in the repository do not contain licensing information at the moment, the planner is published under the GNU General Public License 3 (GPL).
 
-We will install PROST in the directory prost-planner of our home directory and we assume that this is the working directory for the remainder of the installation. For this, open a terminal and type:
+We will install PROST in the directory prost-planner of our home directory and we assume that this is the working directory for the remainder of the installation. Of course, you can replace ~/prost-planner with any other directory, but we assume for the rest of this installation guide that this is the folder where PROST is installed. As a first step, open a terminal and type:
 
 ```
 cd ~ && mkdir prost-planner && cd prost-planner
@@ -35,9 +35,6 @@ The source code is made available in a public git repository. You can clone it t
 $ git clone git@github.com:prost-planner/prost.git ~/prost-planner
 $ cd ~/prost-planner
 ```
-
-You can replace ~/prost-planner with any other directory, but we assume for the rest of this installation guide that the Prost repo has been cloned to that folder.
-
 ***
 
 ### **Compilation**
