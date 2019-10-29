@@ -82,7 +82,7 @@ $ cd ~/prost-planner
 $ ./prost.py [BUILD_MODE] INSTANCE_NAME CONFIG
 
 ```
-where replacing the optional argument BUILD_MODE with "--debug" runs the planner in dwebug mode and INSTANCE_NAME is the name of an instance loaded with rddlsim (e.g., elevators_inst_mdp__1 for the first instance of the elevators domain of IPC 2011). If you use PROST this way, the parser will create an output file that is passed to the search component. At the end of the run, that output file is deleted. 
+where replacing the optional argument BUILD_MODE with "--debug" runs the planner in debug mode and INSTANCE_NAME is the name of an instance loaded with rddlsim (e.g., elevators_inst_mdp__1 for the first instance of the elevators domain of IPC 2011). If you use PROST this way, the parser will create an output file that is passed to the search component. At the end of the run, that output file is deleted. 
 
 CONFIG is the configuration you want to use for the search component. To run the PROST planner in the version that was used at IPC 2011 (2014) and a seed of 1, replace CONFIG with `"[PROST -s 1 -se [IPC2011]]"` (`"[PROST -s 1 -se [IPC2014]]"`). For more information on search parameters of PROST and to see all search algorithms and heuristics that are implemented, run prost.py without any arguments.
 
