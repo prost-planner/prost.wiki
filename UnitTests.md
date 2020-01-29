@@ -74,12 +74,12 @@ We will create a separate test file in `src/search/tests/bipolar_recommendation_
 with the following content:
 
 ```
-#include "../../doctest/doctest.h"
+#include "test_utils.cc"
 
 #include "../bipolar_recommendation.h"
 #include "../thts.h"
 
-TEST_CASE("Testing BipolarRecommendation") {
+TEST_CASE_FIXTURE(ProstUnitTest, "Testing BipolarRecommendation") {
     SearchNode* node = new SearchNode(1.0, 10);
     BipolarRecommendation recommendation(NULL);
     std::vector<int> result;
@@ -103,8 +103,11 @@ set(SEARCH_TESTS
 ```
 
 This is all we have to do to activate our tests. In particular, when we add a
-new test file we have to include doctest.h, and we have to make CMake aware of
-our new test.
+new test file we have to include test_utils.cc, and we have to make CMake aware of
+our new test. We use test fixtures in Prost, since it allows to automatically reset
+static class members, which would otherwise be kept between unit tests and can lead
+to unexpected behaviour.
+
 It is important to note that **tests are only built when compiled with the debug
 flag**.
 
@@ -143,12 +146,12 @@ forgot to add the essential part of the test: checking that the result is
 correct. We add two lines to the test after calling recommendation.recommend:
 
 ```
-#include "../../doctest/doctest.h"
+#include "test_utils.cc"
 
 #include "../bipolar_recommendation.h"
 #include "../thts.h"
 
-TEST_CASE("Testing BipolarRecommendation") {
+TEST_CASE_FIXTURE(ProstUnitTest, "Testing BipolarRecommendation") {
     SearchNode* node = new SearchNode(1.0, 10);
     BipolarRecommendation recommendation(NULL);
     std::vector<int> result;
@@ -193,12 +196,12 @@ our test by replacing the first `CHECK` with a `REQUIRE`:
 after the first assertion is violated.
 
 ```
-#include "../../doctest/doctest.h"
+#include "test_utils.cc"
 
 #include "../bipolar_recommendation.h"
 #include "../thts.h"
 
-TEST_CASE("Testing BipolarRecommendation") {
+TEST_CASE_FIXTURE(ProstUnitTest, "Testing BipolarRecommendation") {
     SearchNode* node = new SearchNode(1.0, 10);
     BipolarRecommendation recommendation(NULL);
     std::vector<int> result;
@@ -229,12 +232,12 @@ TEST CASE:  Testing BipolarRecommendation
 Before we implement our method we write the second case of our test:
 
 ```
-#include "../../doctest/doctest.h"
+#include "test_utils.cc"
 
 #include "../bipolar_recommendation.h"
 #include "../thts.h"
 
-TEST_CASE("Testing BipolarRecommendation") {
+TEST_CASE_FIXTURE(ProstUnitTest, "Testing BipolarRecommendation") {
     SearchNode* node = new SearchNode(1.0, 10);
     BipolarRecommendation recommendation(NULL);
     std::vector<int> result;
