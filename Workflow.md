@@ -41,6 +41,6 @@ If you are about to develop some enhancement or fix some bug, you should stick t
 
 14. When the developer and the reviewer agree that the issue is resolved, the reviewer closes the pull request by merging the code into the master branch of the prost-dev repository. Delete the branch after performing the merge (github asks this after having merged).
 
-15. The reviewer pushes the updated default branch to the prost repository via ``git push https://github.com/prost-planner/prost master:master``
+15. The reviewer pushes the updated default branch to the prost repository via ``git push https://github.com/prost-planner/prost master:master`` or ``git push git@github.com:prost-planner/prost.git master:master``.
 
 16. The reviewer closes the issue in the issue tracker and adds a link to the hash of the merge commit.
