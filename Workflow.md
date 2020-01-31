@@ -12,7 +12,7 @@ If you are about to develop some enhancement or fix some bug, you should stick t
 
 3. Create a new branch. If the issue you are working on is **issue #x** in the issue tracker, name the branch **issue-x**. Please make sure that the name is (really!) the word "issue", followed by a minus sign, followed by the number. Assuming you work on issue 42, the following command creates the correct (local) branch: `` $ git checkout -b issue-42 ``.
 
-4. Make sure the first commit you do on this branch starts with the sentence ``"Started issue-42 branch."`` and then follow with the rest of your commit messages.
+4. Make an empty commit that indicates work on this issue is started with ``git commit --allow-empty -m "Started issue-42 branch."``.
 
 5. We recommend to follow a test-driven development workflow. A tutorial on how to add unit tests in the planner can be found [here](../UnitTests).
 
