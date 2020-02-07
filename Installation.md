@@ -70,7 +70,7 @@ This enables the usage of the run-server script from the testbed folder. For ins
 
 ```
 $ cd ~/prost-planner/testbed
-$ ./run-server benchmarks/elevators-2011/
+$ ./run-server -b benchmarks/elevators-2011/
 
 ```
 Note that the server has to keep running in order to be able to run the planner (i.e., once you started rddlsim via ./run-server, open another terminal to run PROST).
