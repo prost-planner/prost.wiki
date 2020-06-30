@@ -12,7 +12,7 @@ To set up the virtual environment for Prost Lab in the directory `/path/to/prost
  * `python3 -m venv prostlab-venv` (create virtual environment)
  * `source prostlab-venv/bin/activate` (activate the virtual environment)
  * `pip install -U pip` (upgrade pip)
- * `pip install .prostlab` (install prostlab)
+ * `pip install prostlab` (install prostlab)
 
 You also need to define two environment variables to perform experiments with Prost Lab:
 
