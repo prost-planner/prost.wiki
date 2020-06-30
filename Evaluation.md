@@ -21,7 +21,7 @@ You also need to define two environment variables to perform experiments with Pr
 
 ## Performing an experiment
 
-If you haven't just set up Prost Lab as described in the previous point, you need to re-activate your virtual environment by switching to the directory containing Prost Lab and by running `source .venv/bin/activate`. To run an experiment with Prost Lab, you need to set up a python script that uses Prost Lab. An example script can be found at `testbed/experiments/issue-83/exp1.py`. If you plan to perform experiments on the IPC benchmark suite that comes with Prost, we recommend to copy the file `testbed/experiments/issue-83/ipc_benchmarks.py` to your experiment folder and load the IPC benchmarks, e.g. by using the predefined benchmarks suites "IPC2011", "IPC2014", "IPC2018" or "IPC_ALL".
+If you haven't just set up Prost Lab as described in the previous point, you need to re-activate your virtual environment by switching to the directory containing the virtual environment for Prost Lab and by running `source prostlab-venv/bin/activate`. To run an experiment with Prost Lab, you need to set up a python script that uses Prost Lab. An example script can be found at `testbed/experiments/issue-83/exp1.py`. If you plan to perform experiments on the IPC benchmark suite that comes with Prost, we recommend to copy the file `testbed/experiments/issue-83/ipc_benchmarks.py` to your experiment folder and load the IPC benchmarks, e.g. by using the predefined benchmarks suites "IPC2011", "IPC2014", "IPC2018" or "IPC_ALL".
 
 
 
