@@ -14,7 +14,13 @@ To set up the virtual environment for Prost Lab in the directory `/path/to/prost
  * `pip install -U pip` (upgrade pip)
  * `pip install prostlab` (install prostlab)
 
-You also need to define two environment variables to perform experiments with Prost Lab:
+If you want to install the latest development version and/or need to change Prost Lab itself, you can clone the Prost Lab repository and install it in the virtual environment:
+
+ * `git clone https://github.com/prost-planner/prostlab.git` (clone the repo)
+ * `cd prostlab` (switch into prostlab directory)
+ * `pip install --editable ./` (install prostlab)
+
+In both cases, you need to define two environment variables to perform experiments with Prost Lab:
 
  * PROST_BENCHMARKS points to the testbed/benchmarks directory of your prost clone
  * RDDLSIM_ROOT points to the root directory of rddlsim 
