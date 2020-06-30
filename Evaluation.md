@@ -6,14 +6,13 @@ We believe that the easiest way to use Prost Lab is by installing it in a virtua
 
 ## Setting up Prost Lab
 
-To set up Prost Lab, perform the following steps:
+To set up the virtual environment for Prost Lab in the directory `/path/to/prostlab-venv`, perform the following steps:
 
- * `git clone https://github.com/prost-planner/prostlab.git /path/to/prostlab` (clone the repo)
- * `cd /path/to/prostlab` (switch to directory containing Prost Lab)
- * `python3 -m venv .venv` (create virtual environment)
- * `source .venv/bin/activate` (activate the virtual environment)
+ * `cd /path/to/prostlab-venv` (switch to directory)
+ * `python3 -m venv prostlab-venv` (create virtual environment)
+ * `source prostlab-venv/bin/activate` (activate the virtual environment)
  * `pip install -U pip` (upgrade pip)
- * `pip install ./` (install prostlab)
+ * `pip install .prostlab` (install prostlab)
 
 You also need to define two environment variables to perform experiments with Prost Lab:
 
