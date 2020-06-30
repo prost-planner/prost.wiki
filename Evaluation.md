@@ -13,9 +13,9 @@ To set up Prost Lab, perform the following steps:
  * `python3 -m venv .venv` (create virtual environment)
  * `source .venv/bin/activate` (activate the virtual environment)
  * `pip install -U pip` (upgrade pip)
- * `pip install prostlab` (install prostlab)
+ * `pip install ./` (install prostlab)
 
-You also need to set two environment variables to perform experiments with Prost Lab:
+You also need to define two environment variables to perform experiments with Prost Lab:
 
  * PROST_BENCHMARKS points to the testbed/benchmarks directory of your prost clone
  * RDDLSIM_ROOT points to the root directory of rddlsim 
