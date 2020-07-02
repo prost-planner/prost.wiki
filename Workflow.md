@@ -21,7 +21,7 @@ To be able to determine which commits belong to which issue even after merging i
 
 7. Always make sure that your changes are compatible with the [coding style](../CodingConventions).
 
-8. If you would like to share your code (because the issue is resolved or for some intermediate discussion), push your changes to the prost-dev repository with `` $ git push --set-upstream origin issue-42``. The parameters after "git push" are only necessary the first time you push a branch to the prost-dev repository.
+8. If you would like to share your code (because the issue is resolved or for some intermediate discussion), push your changes to the prost-dev repository with `` $ git push --set-upstream origin issue-42``. The parameters after "git push" are only necessary the first time you push a branch to the prost-dev repository. Before you push, you can clean up your commit history with `git rebase` as described [here](https://www.atlassian.com/git/tutorials/merging-vs-rebasing). Please note that this can also be used to prepend "Issue-x: " to commit messages where you forgot this prefix.
 
 9. If you would like to have someone look at your code _even though the issue isn't fixed yet_, find a reviewer who agrees to review your code and use a pull request to discuss the current state of the work. The pull request is declined at the end of the discussion.
 
