@@ -20,6 +20,7 @@ In case you have any questions about the usage of PROST, feel free to write us a
 ***
 
 # **News**
+* Experiments with Prost can now be performed with the lab framework, which makes it significantly easier to evaluate new planner features. For more information see the [corresponding wiki page](Evaluation). (07 July 2020)
 * The Prost repo is now a git repo and has moved to github. (18 October 2019)
 * Prost is now built with CMake ((Issue #38). (14 September 2018)
 * Congratulations to Florian Geißer and David Speck who won the discrete MDP probabilistic track of IPC 2018 with their (Prost based) Prost-DD planner. (29 June 2018)
