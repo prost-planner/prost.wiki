@@ -38,10 +38,22 @@ To be able to determine which commits belong to which issue even after merging i
 
 12. Find a reviewer for the final review and submit a pull request.
 
-13. Discuss the implementation with that reviewer and make final adaptions based on the discussion. If anything important comes up during discussion, make sure to add a note in the issue tracker as the pull request discussion will not be archived.
+13. Discuss the implementation with that reviewer and make final adaptions based on the discussion. In some cases, it might make sense to divide the requested changes into subtasks that are dealt with in temporary branches that branch off the issue branch. As a naming convention, we name these branches issue-<num>-review-<num2>, where <num> is the current issue and <num2> an increasing counter starting with 1. The advantage is that the reviewer can easily have a look at the changes again in a new pull request that compares issue-<num> with issue-<num>-review-<num2>. Make sure that commits in this new branch do ***not*** start with "Issue-<num>-review-<num2>:", but still with "Issue-<num>:". When everyone involved is happy with the subtask, we merge the branch issue-<num>-review-<num2> back into issue-<num> with a "fast-forward" merge, i.e. such that there is no separate commit message for the merge. In the case that the branch issue-<num>-review-<num2> branches off the head of issue-<num>, this is possible with
 
-14. When the developer and the reviewer agree that the issue is resolved, the reviewer closes the pull request by merging the code into the master branch of the prost-dev repository. Delete the branch after performing the merge (github asks this after having merged).
+```
+git checkout issue-<num>
+git merge --ff-only issue-<num>-review-<num2> 
+git push
+git push -d origin issue-<num>-review-<num2>
+git branch -d issue-<num>-review-<num2>   
+```
 
-15. The reviewer pushes the updated default branch to the prost repository via ``git push https://github.com/prost-planner/prost master:master`` or ``git push git@github.com:prost-planner/prost.git master:master``.
+If someone worked on the issue-<num> branch in the meantime, rebase the issue-<num>-review-<num2> branch to the head of issue-<num> beforehand (untested).
 
-16. The reviewer closes the issue in the issue tracker and adds a link to the hash of the merge commit.
+14. If anything important comes up during discussion (either in the pull request between issue-<num> and master, or in a subtask pull request between issue-<num>-review-<num2> and issue-<num>), make sure to add a note in the issue tracker as the pull request discussion will not be archived.
+
+15. When the developer and the reviewer agree that the issue is resolved, the reviewer closes the pull request by merging the code into the master branch of the prost-dev repository. Delete the branch after performing the merge (github asks this after having merged).
+
+16. The reviewer pushes the updated default branch to the prost repository via ``git push https://github.com/prost-planner/prost master:master`` or ``git push git@github.com:prost-planner/prost.git master:master``.
+
+17. The reviewer closes the issue in the issue tracker and adds a link to the hash of the merge commit.
