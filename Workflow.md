@@ -22,18 +22,22 @@ If you are about to develop some enhancement or fix some bug, you should stick t
 
 ~8. If you would like to share your code (because the issue is resolved or for some intermediate discussion), push your changes to the prost-dev repository with `` $ git push --set-upstream origin issue-42``. The parameters after "git push" are only necessary the first time you push a branch to the prost-dev repository. Before you push, you can clean up your commit history with `git rebase` as described [here](https://www.atlassian.com/git/tutorials/merging-vs-rebasing). Please note that this can also be used to prepend "Issue-x: " to commit messages where you forgot this prefix.~
 
-8. After you have finished your implementation, make sure your issue-branch is up to date with the master branch. If the issue-branch is up to date (i.e., if the HEAD of the master branch is the revision where your issue-branch branches from), we recommend to run
+8. After you have finished your implementation, make sure your issue-branch is up to date with the master branch. First, make sure that the master branch is up to date. Then, find out if your branch has any conflicts with master by executing
+
+```
+git merge --no-commit --no-ff master
+git merge --abort
+```
+
+If the issue-branch is up to date (i.e., if the HEAD of the master branch is the revision where your issue-branch branches from), we recommend to run
 
 `git rebase --interactive`
 
 and clean up your commit history (this doesn't perform a rebase since you do not provide a target, but the --interactive option allows you to mess with the commits in the branch). (TODO: If the issue has been addressed not just by you and you have already pushed to the repo, this can be tricky. Update this after we have some experience for this case.) In particular, make sure that every commit starts with "Issue-<num>: ", i.e., the name of the issue you are working on, followed by a colon and a white space. It might sometimes also make sense to squash several commits into one, which is also something that can be done at this point.
 
-If the issue-branch is not up to date, there are two options to do so: you can either merge the master branch into your issue-branch, or you can rebase your issue-branch to the HEAD of the master branch. Before you decide which option to pick, find out if your branch has any conflicts with master by executing
+If the issue-branch is not up to date, there are two options to do so: you can either merge the master branch into your issue-branch, or you can rebase your issue-branch to the HEAD of the master branch. 
 
-`git merge --no-commit --no-ff master`
-`git merge abort`
-
-in your issue-branch. (TODO: The output of the first command should indicate if there is a conflict or not. Describe what a conflict looks like once we have seen one.) In case there is no conflict, rebase your issue-branch with
+In case there is no conflict, rebase your issue-branch with
 
 `git rebase --interactive master`
 
