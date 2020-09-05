@@ -4,7 +4,7 @@ In the following, we describe how to install PROST on a Ubuntu system. Over the 
 
 PROST is distributed in the hope that it will be useful to anyone, but without any warranty. The planner is not published under any license at the moment, but this is currently discussed in [issue #106](https://github.com/prost-planner/prost/issues/106).
 
-We will install PROST in the directory prost-planner of our home directory and we assume that this is the working directory for the remainder of the installation. Of course, you can replace ~/prost-planner with any other directory, but we assume for the rest of this installation guide that this is the folder where PROST is installed. As a first step, open a terminal and type:
+We will install PROST in the directory prost-planner of our home directory and we assume that this is the working directory for the remainder of the installation. We assume the user is prost-user (and therefore the home directory is `/home/prost-user/`. Of course, you can replace ~/prost-planner with any other directory, but we assume for the rest of this installation guide that this is the folder where PROST is installed. As a first step, open a terminal and type:
 
 ```
 cd ~ && mkdir prost-planner
@@ -35,7 +35,7 @@ Without any guarantee for success, you can try the following steps to install z3
  * `mkdir z3-binaries` (create z3 installation directory)
  * `git clone git@github.com:Z3Prover/z3.git z3` (clone z3 repo)
  * `cd z3` (switch to directory)
- * `./configure --prefix=/home/z3-binaries` (configure and pass installation location)
+ * `./configure --prefix=/home/prost-user/z3-binaries` (configure and pass installation location)
  * `make` (build)
  * `make install` (install)
 
