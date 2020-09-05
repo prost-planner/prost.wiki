@@ -36,7 +36,7 @@ Without any guarantee for success, you can try the following steps to install z3
  * `git clone git@github.com:Z3Prover/z3.git z3` (clone z3 repo)
  * `cd z3` (switch to directory)
  * `./configure --prefix=/home/prost-user/z3-binaries` (configure and pass installation location)
- * `make` (build)
+ * `cd build && make` (build)
  * `make install` (install)
 
 If BuDDy or z3 is not found automatically, you can set the environment variables
