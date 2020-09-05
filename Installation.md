@@ -32,10 +32,9 @@ $ sudo apt install git g++ cmake bison flex libbdd-dev
 Installation information for z3 can be found [here](https://github.com/Z3Prover/z3).
 Without any guarantee for success, you can try the following steps to install z3:
 
- * `mkdir z3-binaries` (create z3 installation directory)
  * `git clone git@github.com:Z3Prover/z3.git z3` (clone z3 repo)
  * `cd z3` (switch to directory)
- * `./configure --prefix=/home/prost-user/z3-binaries` (configure and pass installation location)
+ * `python scripts/mk_make.py --prefix=/home/prost-user/z3-binaries` (configure and pass installation location)
  * `cd build && make` (build)
  * `make install` (install)
 
