@@ -2,7 +2,7 @@
 
 In the following, we describe how to install PROST on a Ubuntu system. Over the last few years, we had several Ubuntu versions installed and never encountered any problems with the installation routine, so we assume that it should work on any sufficiently recent version. At the moment, no other operating system is supported, but we are working on the integration of a patch that allows to run PROST on Windows (see issue #31 for more information). 
 
-PROST is distributed in the hope that it will be useful to anyone, but without any warranty. Even though the source files in the repository do not contain licensing information at the moment, the planner is published under the GNU General Public License 3 (GPL).
+PROST is distributed in the hope that it will be useful to anyone, but without any warranty. The planner is not published under any license at the moment, but this is currently discussed in [issue #106](https://github.com/prost-planner/prost/issues/106).
 
 We will install PROST in the directory prost-planner of our home directory and we assume that this is the working directory for the remainder of the installation. Of course, you can replace ~/prost-planner with any other directory, but we assume for the rest of this installation guide that this is the folder where PROST is installed. As a first step, open a terminal and type:
 
@@ -18,15 +18,30 @@ cd ~ && mkdir prost-planner
 * g++
 * cmake
 * [BuDDy](http://sourceforge.net/projects/buddy/)
-* Flex / Bison
+* Flex (2.6.4 or higher) / Bison (3.0.4)
+* [Z3](https://github.com/Z3Prover/z3)
 
-All dependencies are installed by the following command:
+Except for Z3, dependencies are installed by the following command:
 
 ```
 $ sudo apt install git g++ cmake bison flex libbdd-dev
 ```
 
 ***
+
+Installation information for z3 can be found [here](https://github.com/Z3Prover/z3).
+Without any guarantee for success, you can try the following steps to install z3:
+
+ * `mkdir z3-binaries` (create z3 installation directory)
+ * `git clone git@github.com:Z3Prover/z3.git z3` (clone z3 repo)
+ * `cd z3` (switch to directory)
+ * `./configure --prefix=/home/z3-binaries` (configure and pass installation location)
+ * `make` (build)
+ * `make install` (install)
+
+If BuDDy or z3 is not found automatically, you can set the environment variables
+`$BDD_ROOT` and `Z3_ROOT`, which point to your BuDDY and z3 installation, resprectively.
+
 
 ### **Obtaining PROST**
 The source code is made available in a public git repository. You can clone it to the directory prost-planner in your home folder with the following command:
