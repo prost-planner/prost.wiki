@@ -1,7 +1,7 @@
 This page lists recent major planner changes to the planner.
 
 
-### Commit <issue-102 mergeid>:
+### Commit [6a3ee67](https://github.com/prost-planner/prost/commit/6a3ee67445a32ecf213163d96359391df149154f):
 
 This rather large changeset is mainly concerned with changes to the parser component of the planner. The major changes are:
 
