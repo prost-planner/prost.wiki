@@ -20,40 +20,39 @@ If you are about to develop some enhancement or fix some bug, you should stick t
 
 7. Always make sure that your changes are compatible with the [coding style](../CodingConventions).
 
-~8. If you would like to share your code (because the issue is resolved or for some intermediate discussion), push your changes to the prost-dev repository with `` $ git push --set-upstream origin issue-42``. The parameters after "git push" are only necessary the first time you push a branch to the prost-dev repository. Before you push, you can clean up your commit history with `git rebase` as described [here](https://www.atlassian.com/git/tutorials/merging-vs-rebasing). Please note that this can also be used to prepend "Issue-x: " to commit messages where you forgot this prefix.~
-
 8. After you have finished your implementation, make sure your issue-branch is up to date with the master branch. First, make sure that the master branch is up to date. Then, find out if your branch has any conflicts with master by executing
 
-```
-git merge --no-commit --no-ff master
-git merge --abort
-```
+    ```
+    git merge --no-commit --no-ff master
+    git merge --abort
+    ```
 
-If the issue-branch is up to date (i.e., if the HEAD of the master branch is the revision where your issue-branch branches from), we recommend to run
+    If the issue-branch is up to date (i.e., if the HEAD of the master branch is the revision where your issue-branch branches from), we 
+recommend to run
 
-`git rebase --interactive`
+    `git rebase --interactive`
 
-and clean up your commit history (this doesn't perform a rebase since you do not provide a target, but the --interactive option allows you to mess with the commits in the branch). (TODO: If the issue has been addressed not just by you and you have already pushed to the repo, this can be tricky. Update this after we have some experience for this case.) In particular, make sure that every commit starts with "Issue-<num>: ", i.e., the name of the issue you are working on, followed by a colon and a white space. It might sometimes also make sense to squash several commits into one, which is also something that can be done at this point.
+    and clean up your commit history (this doesn't perform a rebase since you do not provide a target, but the --interactive option allows you to mess with the commits in the branch). (TODO: If the issue has been addressed not just by you and you have already pushed to the repo, this can be tricky. Update this after we have some experience for this case.) In particular, make sure that every commit starts with "Issue-<num>: ", i.e., the name of the issue you are working on, followed by a colon and a white space. It might sometimes also make sense to squash several commits into one, which is also something that can be done at this point.
 
-If the issue-branch is not up to date, there are two options to do so: you can either merge the master branch into your issue-branch, or you can rebase your issue-branch to the HEAD of the master branch. 
+    If the issue-branch is not up to date, there are two options to do so: you can either merge the master branch into your issue-branch, or you can rebase your issue-branch to the HEAD of the master branch. 
 
-In case there is no conflict, rebase your issue-branch with
+    In case there is no conflict, rebase your issue-branch with
 
-`git rebase --interactive master`
+    `git rebase --interactive master`
 
-The --interactive option again gives you the chance to clean up your commit history as described above. After having performed the rebase, you need to push your changes to the github repo with
+    The --interactive option again gives you the chance to clean up your commit history as described above. After having performed the rebase, you need to push your changes to the github repo with
 
-`git push --force`
+    `git push --force`
 
-where the `force` option is necessary if you are rebasing commits that were already pushed to the repo before (because the rebase rewrites the repo history in this case).
+    where the `force` option is necessary if you are rebasing commits that were already pushed to the repo before (because the rebase rewrites the repo history in this case).
 
-If there are conflicts, you are free to merge the master branch into your branch instead of performing a rebase, but you can also decide to perform a rebase (in that case, follow the procedure described before). If you decide to merge, we still recommend to clean up your commit history as descibed above. Afterwards, run
+    If there are conflicts, you are free to merge the master branch into your branch instead of performing a rebase, but you can also decide to perform a rebase (in that case, follow the procedure described before). If you decide to merge, we still recommend to clean up your commit history as descibed above. Afterwards, run
 
-`git merge master`
+    `git merge master`
 
-and resolve all conflicts generated by the merge. In this case, you can push the changes as usual with
+    and resolve all conflicts generated by the merge. In this case, you can push the changes as usual with
 
-`git push`.
+    `git push`.
 
 9. If you would like to have someone look at your code _even though the issue isn't fixed yet_, find a reviewer who agrees to review your code and use a pull request to discuss the current state of the work. The pull request is declined at the end of the discussion.
 
@@ -72,15 +71,15 @@ and resolve all conflicts generated by the merge. In this case, you can push the
 
 13. Discuss the implementation with that reviewer and make final adaptions based on the discussion. In some cases, it might make sense to divide the requested changes into subtasks that are dealt with in temporary branches that branch off the issue branch. As a naming convention, we name these branches issue-<num>-review-<num2>, where <num> is the current issue and <num2> an increasing counter starting with 1. The advantage is that the reviewer can easily have a look at the changes again in a new pull request that compares issue-<num> with issue-<num>-review-<num2>. Make sure that commits in this new branch do ***not*** start with "Issue-<num>-review-<num2>:", but still with "Issue-<num>:". When everyone involved is happy with the subtask, we merge the branch issue-<num>-review-<num2> back into issue-<num> with a "fast-forward" merge, i.e. such that there is no separate commit message for the merge. In the case that the branch issue-<num>-review-<num2> branches off the head of issue-<num>, this is possible with
 
-```
-git checkout issue-<num>
-git merge --ff-only issue-<num>-review-<num2> 
-git push
-git push -d origin issue-<num>-review-<num2>
-git branch -d issue-<num>-review-<num2>   
-```
+    ```
+    git checkout issue-<num>
+    git merge --ff-only issue-<num>-review-<num2> 
+    git push
+    git push -d origin issue-<num>-review-<num2>
+    git branch -d issue-<num>-review-<num2>   
+    ```
 
-If someone worked on the issue-<num> branch in the meantime, rebase the issue-<num>-review-<num2> branch to the head of issue-<num> beforehand (untested).
+    If someone worked on the issue-<num> branch in the meantime, rebase the issue-<num>-review-<num2> branch to the head of issue-<num> beforehand (untested).
 
 14. If anything important comes up during discussion (either in the pull request between issue-<num> and master, or in a subtask pull request between issue-<num>-review-<num2> and issue-<num>), make sure to add a note in the issue tracker as the pull request discussion will not be archived.
 
