@@ -12,3 +12,11 @@ This rather large changeset is mainly concerned with changes to the parser compo
 
 Developer note: the code review discussion for this pull request exceeded 400 comments.
 
+
+***
+
+### Commit [ad70a89f](https://github.com/prost-planner/prost/commit/ad70a89f578c7711c8c90730e5e571f56b9162e7) (02 July 2020):
+
+This changeset is concerned with the way experiments are performed and evaluated with Prost. The major change is that all experiment scripts have been removed. We now recommend to use the (newly created) [prostlab](https://github.com/prost-planner/prostlab) framework to perform and evaluate experiments. 
+
+
