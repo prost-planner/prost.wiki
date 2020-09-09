@@ -39,7 +39,7 @@ Without any guarantee for success, you can try the following steps to install Z3
  * `make install` (install)
 
 If BuDDy or Z3 is not found automatically, you can set the environment variables
-`$BDD_ROOT` and `Z3_ROOT`, which point to your BuDDY and Z3 installation, resprectively.
+`BDD_ROOT` and `Z3_ROOT`, which point to your BuDDY and Z3 installation, resprectively.
 
 
 ### **Obtaining PROST**
