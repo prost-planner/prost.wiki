@@ -1,6 +1,6 @@
 # Development workflow
 
-To continue development of the PROST planner, we use an additional (private) development repository [prost-dev](https://github.com/thomaskeller79/prost-dev/). If you have not been granted access so far please write an email to [Thomas Keller](mailto:tho.keller@unibas.ch).
+To continue development of the PROST planner, we use an additional (private) development repository [prost-dev](https://github.com/prost-planner/prost-dev/). If you have not been granted access so far please write an email to [Thomas Keller](mailto:tho.keller@unibas.ch).
 
 Additionally, we use the [issue-tracker](https://github.com/prost-planner/prost/issues) of the (non-dev!) repository to discuss all plans, changes and progress. As the repository is public, the issue-tracker is public as well.
 
