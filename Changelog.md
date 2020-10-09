@@ -1,4 +1,4 @@
-This page lists recent major planner changes to the planner.
+This page lists recent major changes to the planner.
 
 
 ### Commit [6a3ee67](https://github.com/prost-planner/prost/commit/6a3ee67445a32ecf213163d96359391df149154f) (09 September 2020):
