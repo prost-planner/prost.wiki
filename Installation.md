@@ -2,8 +2,6 @@
 
 In the following, we describe how to install PROST on a Ubuntu system. Over the last few years, we had several Ubuntu versions installed and never encountered any problems with the installation routine, so we assume that it should work on any sufficiently recent version. At the moment, no other operating system is supported, but we are working on the integration of a patch that allows to run PROST on Windows (see issue #31 for more information). 
 
-PROST is distributed in the hope that it will be useful to anyone, but without any warranty. The planner is not published under any license at the moment, but this is currently discussed in [issue #106](https://github.com/prost-planner/prost/issues/106).
-
 We will install PROST in the directory prost-planner of our home directory and we assume that this is the working directory for the remainder of the installation. We assume the user is prost-user (and therefore the home directory is `/home/prost-user/`. Of course, you can replace ~/prost-planner with any other directory, but we assume for the rest of this installation guide that this is the folder where PROST is installed. As a first step, open a terminal and type:
 
 ```
