@@ -20,6 +20,7 @@ In case you have any questions about the usage of PROST, feel free to write us a
 ***
 
 # **News**
+* Prost is now released under the MIT license. (26 February 2021)
 * The RDDL parser component of the planner received a large update. An overview of the changes can be found in the [changelog](Changelog). Note that the [installation instructions](Installation) have been updated. (09 September 2020)
 * Experiments with Prost can now be performed with the lab framework, which makes it significantly easier to evaluate new planner features. For more information see the [corresponding wiki page](Evaluation). (07 July 2020)
 * The Prost repo is now a git repo and has moved to github. (18 October 2019)
@@ -35,29 +36,3 @@ In case you have any questions about the usage of PROST, feel free to write us a
 * State action constraint handling has been added to the framework (Issue #2). For the first time, PROST supports a larger fragment of RDDL than the one that was used for [IPPC 2011](http://users.cecs.anu.edu.au/~ssanner/IPPC_2011/). (1 April 2013)
 * The old website "prost.informatik.uni-freiburg.de", which now redirects here, went online. (27 August 2012)
 * The PROST planner is the **Winner of [IPPC 2011](http://users.cecs.anu.edu.au/~ssanner/IPPC_2011/)**. (14 June 2011)
-
-***
-
-# **Credits**
-
-There are quite a few people who have contributed to PROST since the planner's development was started around December 2010, and this is the place where we give credit to whom credit is due (these are ordered alphabetically):
-
-* Augusto Blaas Correa (core developer, 2019)
-* Patrick Eyerich (core developer, 2010-2012)
-* Florian Geißer (core developer, 2014-2019)
-* Max Grüner (bug fix, 2015)
-* Thomas Keller (core developer, 2010-2019)
-* Dorde Relic (HiWi, 2016-2018)
-* Scott Sanner (TCP/IP client, 2010)
-* Joris Scharpff (readme and installation description, 2013)
-* David Speck (core developer, 2019)
-* Florent Teichteil-Koenigsbuch (Windows support, 2016)
-
-Finally, if you 
-
-- have contributed to PROST as well and your name is not in this list (we apologize sincerely in this case, there surely was no harm intended!),
-- have implemented some algorithm or feature in the PROST framework that you would like to see published,
-- wish to collaborate scientifically, or
-- want to contribute to the further development of PROST
-
-please to let us know via [email](mailto:tho.keller@unibas.ch)!
