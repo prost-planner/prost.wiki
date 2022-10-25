@@ -14,7 +14,7 @@ If you are about to develop some enhancement or fix some bug, you should stick t
 
 4. To be able to determine which commits belong to which issue even after merging into master, every commit message in issue branch issue-<num> must start with "Issue-<num>: " followed by a text explaining what was done.
 
-5. We recommend to follow a test-driven development workflow. A tutorial on how to add unit tests in the planner can be found [here](../UnitTests).
+5. We recommend to follow a test-driven development workflow. A tutorial on how to add unit tests in the planner can be found [here](https://github.com/prost-planner/prost/wiki/UnitTests).
 
 6. Resolve the issue in the branch. If there are open questions, discuss in the [issue-tracker](https://github.com/prost-planner/prost/issues) of the prost repository.
 
