@@ -18,7 +18,7 @@ If you are about to develop some enhancement or fix some bug, you should stick t
 
 6. Resolve the issue in the branch. If there are open questions, discuss in the [issue-tracker](https://github.com/prost-planner/prost/issues) of the prost repository.
 
-7. Always make sure that your changes are compatible with the [coding style](../CodingConventions).
+7. Always make sure that your changes are compatible with the [coding style](https://github.com/prost-planner/prost/wiki/CodingConventions).
 
 8. After you have finished your implementation, make sure your issue-branch is up to date with the master branch. First, make sure that the master branch is up to date. Then, find out if your branch has any conflicts with master by executing
 
